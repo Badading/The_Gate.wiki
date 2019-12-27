@@ -17,11 +17,11 @@
         </tr>
         <tr>
             <td><img src="https://user-images.githubusercontent.com/55243641/71526311-8bb18200-28d6-11ea-8810-57b1c3c6ebbc.png"></td>
-            <td><strong>text</strong></td>
+            <td><strong>This symbol appears as long as the adress is invalid</strong></td>
         </tr>
         <tr>
             <td><img src="https://user-images.githubusercontent.com/55243641/71526312-8bb18200-28d6-11ea-8a7a-587dc7e65141.png"></td>
-            <td><strong>text</strong></td>
+            <td><strong>If you see this symbol you can click it to create the gate</strong></td>
         </tr>
 </table>
 
