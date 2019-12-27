@@ -1,7 +1,7 @@
 ## If you just want to play around with the plugin on your server:
 ***
 
-* Get the newest version of the [The_Gate.jar](https://github.com/Badading/The_Gate) and put it in your plugin folder of your Minecraft server.
+* Get the newest version of the [The_Gate.jar](https://github.com/Badading/The_Gate/raw/master/The_Gate.jar) and put it in your plugin folder of your Minecraft server.
 * Start your server the normal way, in the console you should see the plugin being initialized `[The_Gate] Enabling The_Gate vX.X.X`
 * Connect to your server
 * If you have admin rights you can type `/gatetools`
