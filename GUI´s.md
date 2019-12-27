@@ -3,6 +3,8 @@
 ***
 
 ### You will find 3 items in this GUI
-* **Feather**:    "GateCreator_Tool"
-* **Blaze rod**:  "GateEditor_Tool"
-* **Book**:       "Abydos Cartouche"
+* **Book**:       "[Abydos Cartouche](https://github.com/Badading/The_Gate/wiki/Abydos-Cartouche)"
+* **Blaze rod**:  "[GateEditor_Tool](https://github.com/Badading/The_Gate/wiki/GateEditor_Tool)"
+* **Feather**:    "[GateCreator_Tool](https://github.com/Badading/The_Gate/wiki/GateCreator_Tool)"
+
+
