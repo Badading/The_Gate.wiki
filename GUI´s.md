@@ -1,1 +1,1 @@
-coming soon
+The first GUI you want to open is the GateTools_GUI, where you can get your items to create / edit / remove the gates.
