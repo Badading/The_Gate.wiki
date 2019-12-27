@@ -3,7 +3,7 @@
 * [Permission]()
 * [GUI´s]()
   * [Abydos Cartouche]()
-  * [GateEdit_Tool]()
+  * [GateEditor_Tool]()
   * [GateCreator_Tool]()
 * [Config]()
   * [MySQL / SQL / yml]()
