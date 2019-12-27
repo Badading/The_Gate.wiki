@@ -7,4 +7,6 @@
 * **Blaze rod**:  "[GateEditor_Tool](https://github.com/Badading/The_Gate/wiki/GateEditor_Tool)"
 * **Feather**:    "[GateCreator_Tool](https://github.com/Badading/The_Gate/wiki/GateCreator_Tool)"
 
+### These items can be _drag dropped_ into your inventory. 
+
 
