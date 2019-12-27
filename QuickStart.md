@@ -13,5 +13,4 @@
 * Repeat the process to get a second gate (if you have not modified the `config.yml` gates have to be atleast 150 blocks appart)
 * Now you can dial one of the gates
 * Right click the lectern of the Gate where you are to dial the other gate
-* Type in the adress of the other gate and press the redstone-block in the middle
-* You can also click on the elytra and select the other gate (quick-dial)
+* Click on the elytra and select the other gate (quick-dial)
