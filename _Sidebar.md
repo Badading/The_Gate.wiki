@@ -1,5 +1,5 @@
 * [Overview](https://github.com/Badading/The_Gate/wiki#the-gate-overview)
-* [Quickstart]()
+* [Quickstart](https://github.com/Badading/The_Gate/wiki/QuickStart)
 * [Permission]()
 * [GUI´s]()
   * [Abydos Cartouche]()
