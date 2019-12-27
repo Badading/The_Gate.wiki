@@ -1,4 +1,4 @@
-* [Overview](https://github.com/Badading/The_Gate/wiki#the-gate-overview)
+* [Overview](https://github.com/Badading/The_Gate/wiki/Overview)
 * [Quickstart](https://github.com/Badading/The_Gate/wiki/QuickStart)
 * [Permission]()
 * [GUI´s]()
