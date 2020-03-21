@@ -1,4 +1,4 @@
-## The first GUI you want to open is the GateToolsGUI `/gatetools` , where you can get your items to create, edit and remove the gates.
+## The first GUI you want to open is the GateToolsGUI `/gatetools` or `/gt` , where you can get your items to create, edit and remove the gates.
 
 ***
 ![](https://user-images.githubusercontent.com/55243641/71525752-72f39d00-28d3-11ea-8e33-5fb1b1014ac5.png)
