@@ -7,68 +7,104 @@
   </tr>
   
   <tr>
+    <td>thegate.admin.abydoscartouche </td>
+    <td>gives access to the abydoscartouche tool (all gates are visible) </td>
+  </tr>
+  <tr>
+    <td>thegate.admin.dialgate </td>
+    <td>allowes to edit all gates </td>
+  </tr>
+  <tr>
+    <td>thegate.admin.creategate </td>
+    <td>allowes to create gates (ignores config limit) </td>
+  </tr>
+  <tr>
+    <td>thegate.admin.editgate </td>
+    <td>allowes to edit all gates </td>
+  </tr>
+  <tr>
+    <td>thegate.admin.repairgate </td>
+    <td>allowes to repair any gate </td>
+  </tr>
+  <tr>
+    <td>thegate.admin.removegate </td>
+    <td>allowes to remove any gate </td>
+  </tr>
+  <tr>
+    <td>thegate.admin.editallgates </td>
+    <td>gives access to remove-all-gates / repair-all-gates / close-all-gates </td>
+  </tr>
+  <tr>
     <td>thegate.admin.reloadconfig </td>
     <td>needed to reload the config </td>
   </tr>
   <tr>
-    <td>thegate.admin.editgate </td>
-    <td>allows to edit every gate </td>
+    <td>thegate.admin.lockgate </td>
+    <td>allowes to lock any gate </td>
   </tr>
   <tr>
-    <td>thegate.admin.editallgates </td>
-    <td>gives access to remove-all-gates / repair-all-gates / close-all-connections </td>
+    <td>thegate.admin.setprivate </td>
+    <td>allowes to set any gate to private / public </td>
   </tr>
   <tr>
-    <td>thegate.admin.abydoscartouche </td>
-    <td>enables remote access to gates / teleport to gates </td>
+    <td>thegate.admin.tptogate </td>
+    <td>allowes to tp to any gate </td>
   </tr>
   <tr>
-    <td>thegate.admin.creategate </td>
-    <td>enables the admin to place unlimitied gates </td>
+    <td>thegate.admin.editnetwork </td>
+    <td>allowes to edit the networks of any gate </td>
   </tr>
   <tr>
-    <td>thegate.admin.dialgate </td>
-    <td>allows admins to access private gates </td>
+    <td>thegate.admin.editowner </td>
+    <td>allowes to change the owner of any gate </td>
+  </tr>
+  <tr>
+    <td>thegate.admin.editcoowner </td>
+    <td>allowes to add / remove coowner of any gate </td>
+  </tr>
+  <tr>
+    <td>thegate.admin.editmaterial </td>
+    <td>allowes to edit the gate materials of any gate </td>
   </tr>
   <tr>
     <td> </td>
     <td> </td>
-  </tr>
-  <tr>
-    <td>thegate.owner.gatetools </td>
-    <td>for access to the /gatetools command </td>
-  </tr>
-  <tr>
-    <td>thegate.owner.creategate </td>
-    <td>needed to create a gate </td>
-  </tr>
-  <tr>
-    <td>thegate.owner.repairgate </td>
-    <td>needed to use the repair-gate function on a gate owned by the player </td>
   </tr>
   <tr>
     <td>thegate.owner.editgate </td>
-    <td>allows to edit a owned gate </td>
+    <td>allowes to edit owned gates </td>
   </tr>
   <tr>
-    <td>thegate.owner.abydoscartouche </td>
-    <td>enables remote access to owned gates (only public gates and owned gates are visible) </td>
+    <td>thegate.owner.creategate </td>
+    <td>allowes to create gates (up to the limit specified in the config) </td>
   </tr>
   <tr>
-    <td>thegate.owner.abydoscartouche.visablenetwork.[networkname] </td>
-    <td>allows the player to see gates of different networks </td>
+    <td>thegate.owner.repairgate </td>
+    <td>allowes to repair owned gates </td>
+  </tr>
+  <tr>
+    <td>thegate.owner.removegate </td>
+    <td>allowes to remove owened gates </td>
   </tr>
   <tr>
     <td>thegate.owner.editnetwork </td>
-    <td>enables the owner to set a network for his gate </td>
+    <td>allowes to edit the networks of owned gates </td>
   </tr>
   <tr>
-    <td> </td>
-    <td> </td>
+    <td>thegate.owner.lockgate </td>
+    <td>allowes to lock owned gates </td>
   </tr>
   <tr>
-    <td>thegate.network.[networkname] </td>
-    <td>gives the player access to set this network to his gate </td>
+    <td>thegate.owner.setprivate </td>
+    <td>allowes to set owned gates to private / public </td>
+  </tr>
+  <tr>
+    <td>thegate.owner.tptogate </td>
+    <td>allowes to tp to owned gates </td>
+  </tr>
+  <tr>
+    <td>thegate.owner.editmaterial </td>
+    <td>allowes to edit the gate materials of owned gates </td>
   </tr>
   <tr>
     <td> </td>
@@ -76,15 +112,31 @@
   </tr>
   <tr>
     <td>thegate.user.dialgate </td>
-    <td>needed to use DHD to dial </td>
+    <td>allowes access to DHD and dial the gate </td>
+  </tr>
+  </tr>
+  <tr>
+    <td>thegate.user.canceldialing </td>
+    <td>allowes to close an active gate/dialing gate </td>
   </tr>
   <tr>
     <td>thegate.user.quickdial </td>
-    <td>allows the user to quickly dial a gate </td>
+    <td>allowes access to quick dial gui in DHD </td>
   </tr>
   <tr>
     <td>thegate.user.allowteleport </td>
     <td>needed to get teleported </td>
   </tr>
-
+  <tr>
+    <td>thegate.user.abydoscartouche </td>
+    <td>gives access to the abydoscartouche tool </td>
+  </tr>
+  <tr>
+    <td>thegate.user.visablenetwork.[NetworkName] </td>
+    <td>enables visability of all gates asigned to the network in the quickdial and abydos GUIs </td>
+  </tr>
+  <tr>
+    <td>thegate.user.gatetools </td>
+    <td>gives access to /gatetools </td>
+  </tr>
 </table>
