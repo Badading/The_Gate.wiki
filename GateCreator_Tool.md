@@ -4,7 +4,7 @@
 
 ![](https://user-images.githubusercontent.com/55243641/71525751-72f39d00-28d3-11ea-8cb3-76c27874f5f8.png)
 
-**If you have a spesific adress in mind just use the spwan eggs to type it out.** (Hover above them to see the value of the Egg)
+**If you have a specific adress in mind just use the spwan eggs to type it out.** (Hover above them to see the value of the Egg)
 
 <table>
   <tr>
