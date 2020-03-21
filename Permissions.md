@@ -118,7 +118,7 @@
   </tr>
   <tr>
     <td>thegate.user.quickdial </td>
-    <td>allowes access to quick dial gui in DHD </td>
+    <td>allowes access to quick dial GUI in DHD </td>
   </tr>
   <tr>
     <td>thegate.user.allowteleport </td>
