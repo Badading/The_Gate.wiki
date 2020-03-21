@@ -1,8 +1,7 @@
 # Permissions:
-
 <table>
   <tr>
-    <th>Permission</th>
+    <th>Admin Permissions</th>
     <th>Description</th>
   </tr>
   
@@ -67,8 +66,7 @@
     <td>allowes to edit the gate materials of any gate </td>
   </tr>
   <tr>
-    <td> </td>
-    <td> </td>
+    <th>Gate Owner Permissions</th>
   </tr>
   <tr>
     <td>thegate.owner.editgate </td>
@@ -107,8 +105,7 @@
     <td>allowes to edit the gate materials of owned gates </td>
   </tr>
   <tr>
-    <td> </td>
-    <td> </td>
+    <th>User Permissions</th>
   </tr>
   <tr>
     <td>thegate.user.dialgate </td>
