@@ -82,7 +82,7 @@
   </tr>
   <tr>
     <td>thegate.owner.removegate </td>
-    <td>allowes to remove owened gates </td>
+    <td>allowes to remove owned gates </td>
   </tr>
   <tr>
     <td>thegate.owner.editnetwork </td>
@@ -129,8 +129,8 @@
     <td>gives access to the abydoscartouche tool </td>
   </tr>
   <tr>
-    <td>thegate.user.visablenetwork.[NetworkName] </td>
-    <td>enables visability of all gates asigned to the network in the quickdial and abydos GUIs </td>
+    <td>thegate.user.visiblenetwork.[NetworkName] </td>
+    <td>enables visibility of all gates asigned to the network in the quickdial and abydos GUIs </td>
   </tr>
   <tr>
     <td>thegate.user.gatetools </td>
