@@ -9,3 +9,4 @@
   * [MySQL / SQL / yml](https://github.com/Badading/The_Gate/wiki/MySQL---SQL---yml)
   * [Bungeecord](https://github.com/Badading/The_Gate/wiki/Bungeecord)
   * [TextConfig](https://github.com/Badading/The_Gate/wiki/TextConfig)
+* [FAQ](https://github.com/Badading/The_Gate/wiki/FAQ)
