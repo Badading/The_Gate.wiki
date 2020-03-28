@@ -1,1 +1,6 @@
-comming soon
+### Q: Can the gate be permanetly open?
+A: [No](https://stargate.fandom.com/wiki/Wormhole_physics) <-click me for more information
+### Q: Will it work in X.X.X-Version ?
+A: All tested and working versions are stated on the spigot page
+### Q: I have ideas or sugestions for the Plugin where can I submit them ?
+A: You can join our Discord or submit a message on GitHub or Spigot
