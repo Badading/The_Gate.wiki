@@ -1,6 +1,10 @@
 # Quick Setup
 Requierments:
 
+* Low latency MYSQL-Server
+* [Bungeecord setup](https://www.spigotmc.org/wiki/bungeecord/)
+* The Plugin has to be on every spigot/paper server
+
 
 If you just want to try out the new Bungee-mode you have to change the following settings in the `config.yml` file:
 
