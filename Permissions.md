@@ -66,6 +66,10 @@
     <td>allowes to edit the gate materials of any gate </td>
   </tr>
   <tr>
+    <td>thegate.admin.breakdhd </td>
+    <td>allowes to break the DHD of any gate (will unlink DHD automatically </td>
+  </tr>
+  <tr>
     <th>Gate Owner Permissions</th>
   </tr>
   <tr>
