@@ -19,7 +19,7 @@ If you want to use the Bungee-mode you have to change the following settings in 
   `Path: //web-adress/database_name`     web-address of your MYSQL server  
                                         if you have trouble with your SSL certificate and want to disable it append`?SSL=false`
 
-  `AutoSyncDatabase: 6000`              intervall on wich the server syncronises with the database (-1 to disable it)
+  `AutoSyncDatabase: 6000`              intervall on wich the server synchronises with the database (-1 to disable it)
                                         alternatively you can use the `SyncDB`-command
   
  BungeeSettings:
