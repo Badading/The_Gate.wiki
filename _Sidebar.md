@@ -11,7 +11,7 @@
   * [Quick Dial UI](https://github.com/Badading/The_Gate/wiki/Quick-Dial-UI)
   * [Iris Edit UI](https://github.com/Badading/The_Gate/wiki/Iris-Edit-UI)
 * [Config](https://github.com/Badading/The_Gate/wiki/Config)
-  * [MySQL / SQL / yml](https://github.com/Badading/The_Gate/wiki/MySQL---SQL---yml)
+  * [MySQL / SQL](https://github.com/Badading/The_Gate/wiki/MySQL---SQL---yml)
   * [Bungeecord](https://github.com/Badading/The_Gate/wiki/Bungeecord)
   * [TextConfig](https://github.com/Badading/The_Gate/wiki/TextConfig)
 * [FAQ](https://github.com/Badading/The_Gate/wiki/FAQ)
