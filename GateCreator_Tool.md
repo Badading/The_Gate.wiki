@@ -13,7 +13,7 @@
         </tr>
         <tr>
             <td><img src="https://user-images.githubusercontent.com/55243641/71526146-b818ce80-28d5-11ea-95f9-7aba1feb950c.png"></td>
-            <td><strong color="Red">Will clear the already chosen values so you can start over.</strong></td>
+            <td><strong>Will clear the already chosen values so you can start over.</strong></td>
         </tr>
         <tr>
             <td><img src="https://user-images.githubusercontent.com/55243641/71526311-8bb18200-28d6-11ea-8810-57b1c3c6ebbc.png"></td>
