@@ -9,7 +9,7 @@
 * [GUI´s](https://github.com/Badading/The_Gate/wiki/GUI%C2%B4s)
   * [Gate Tools UI]
   * [Abydos Cartouche](https://github.com/Badading/The_Gate/wiki/Abydos-Cartouche)
-  * [Gate Editor UI]
+  * [Gate Editor UI](https://github.com/Badading/The_Gate/wiki/Gate-Editor-UI)
     * [Network UI](https://github.com/Badading/The_Gate/wiki/Network-UI)
     * [Iris Edit UI](https://github.com/Badading/The_Gate/wiki/Iris-Edit-UI)
     * [Co-Owner UI](https://github.com/Badading/The_Gate/wiki/Co-Owner-UI)
