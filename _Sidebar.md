@@ -6,6 +6,7 @@
   * [GateEditor Tool](https://github.com/Badading/The_Gate/wiki/GateEditor_Tool)
   * [GateCreator Tool](https://github.com/Badading/The_Gate/wiki/GateCreator_Tool)
   * [Co-Owner UI](https://github.com/Badading/The_Gate/wiki/Co-Owner-UI)
+  * [DHD UI](https://github.com/Badading/The_Gate/wiki/DHD-UI)
 * [Config](https://github.com/Badading/The_Gate/wiki/Config)
   * [MySQL / SQL / yml](https://github.com/Badading/The_Gate/wiki/MySQL---SQL---yml)
   * [Bungeecord](https://github.com/Badading/The_Gate/wiki/Bungeecord)
