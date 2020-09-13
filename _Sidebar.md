@@ -17,7 +17,7 @@
     * [Gate Crystal UI](https://github.com/Badading/The_Gate/wiki/Gate-Crystal-UI)
   * [DHD UI](https://github.com/Badading/The_Gate/wiki/DHD-UI)
     * [Quick Dial UI](https://github.com/Badading/The_Gate/wiki/Quick-Dial-UI)
-  * [Iris IDC UI]
+  * [Iris IDC UI](https://github.com/Badading/The_Gate/wiki/Iris-IDC-UI)
 * [Config](https://github.com/Badading/The_Gate/wiki/Config)
   * [Bungeecord](https://github.com/Badading/The_Gate/wiki/Bungeecord)
 * [TextConfig](https://github.com/Badading/The_Gate/wiki/TextConfig)
