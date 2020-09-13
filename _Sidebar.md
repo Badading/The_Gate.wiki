@@ -3,7 +3,7 @@
 * [Permission](https://github.com/Badading/The_Gate/wiki/Permissions)
 * [Tools](https://github.com/Badading/The_Gate/wiki/Tools)
   * [Gate Create Tool](https://github.com/Badading/The_Gate/wiki/Gate-Create-Tool)
-  * [Gate Edit Tool]
+  * [Gate Edit Tool](Gate Edit Tool)
   * [Abydos Cartouche]
   * [IDC Transmitter]
 * [GUI´s](https://github.com/Badading/The_Gate/wiki/GUI%C2%B4s)
