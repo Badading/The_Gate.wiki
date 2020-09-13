@@ -7,7 +7,7 @@
   * [Abydos Cartouche]
   * [IDC Transmitter]
 * [GUI´s](https://github.com/Badading/The_Gate/wiki/GUI%C2%B4s)
-  * [Gate Tools UI]
+  * [Gate Tools UI](https://github.com/Badading/The_Gate/wiki/Gate-Tools-UI)
   * [Abydos Cartouche](https://github.com/Badading/The_Gate/wiki/Abydos-Cartouche)
   * [Gate Editor UI](https://github.com/Badading/The_Gate/wiki/Gate-Editor-UI)
     * [Network UI](https://github.com/Badading/The_Gate/wiki/Network-UI)
