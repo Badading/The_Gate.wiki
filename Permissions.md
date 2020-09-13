@@ -67,8 +67,30 @@
   </tr>
   <tr>
     <td>thegate.admin.breakdhd </td>
-    <td>allowes to break the DHD of any gate (will unlink DHD automatically </td>
+    <td>allowes to break the DHD of any gate (will unlink DHD automatically) </td>
   </tr>
+  <tr>
+    <td>thegate.admin.ignoreiris </td>
+    <td>ignores an active iris (you will telleport and not die) </td>
+  </tr>
+  <tr>
+    <td>thegate.admin.useiris </td>
+    <td>allowes to close/open the iris of any gate </td>
+  </tr>
+  <tr>
+    <td>thegate.admin.editidccode </td>
+    <td>allowes to change the iris code on any gate </td>
+  </tr>
+  <tr>
+    <td>thegate.admin.editirismaterial </td>
+    <td>allowes to edit the material of the iris of any gate </td>
+  </tr>
+  <tr>
+    <td>thegate.admin.syncdatabase </td>
+    <td>allowes to manually sync with the database </td>
+  </tr>
+
+
   <tr>
     <th>Gate Owner Permissions</th>
   </tr>
@@ -109,6 +131,20 @@
     <td>allowes to edit the gate materials of owned gates </td>
   </tr>
   <tr>
+    <td>thegate.owner.useiris </td>
+    <td>allowes to close/open the iris of owned gates </td>
+  </tr>
+  <tr>
+    <td>thegate.owner.editidccode </td>
+    <td>allowes to change the iris code on owned gates </td>
+  </tr>
+  <tr>
+    <td>thegate.owner.editirismaterial </td>
+    <td>allowes to edit the material of the iris of owned gates </td>
+  </tr>
+  
+  
+  <tr>
     <th>User Permissions</th>
   </tr>
   <tr>
@@ -139,5 +175,13 @@
   <tr>
     <td>thegate.user.gatetools </td>
     <td>gives access to /gatetools </td>
+  </tr>
+  <tr>
+    <td>thegate.user.idctransmitter </td>
+    <td>gives access to the idctransmitter (tool to open the iris) </td>
+  </tr>
+  <tr>
+    <td>thegate.user.viewgatename </td>
+    <td>users with this permission will see infos hovering over every gate </td>
   </tr>
 </table>
