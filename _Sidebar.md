@@ -22,4 +22,3 @@
   * [Bungeecord](https://github.com/Badading/The_Gate/wiki/Bungeecord)
 * [TextConfig](https://github.com/Badading/The_Gate/wiki/TextConfig)
 * [FAQ](https://github.com/Badading/The_Gate/wiki/FAQ)
-* [test](https://github.com/Badading/The_Gate/blob/master/TextConfig_FR.yml)
