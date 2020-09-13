@@ -1,74 +1,9 @@
-´´´
+```
 #######################################
 #-------------------------------------#
-#-     The Gate v0.1.9-1mc1.15.2     -#
+#-     The Gate v0.1.9-1mc1.16.2     -#
 #-------------------------------------#
 #######################################
-
-#################################################################
-#---------------------------------------------------------------#
-#-              This Plugin uses some Permissions              -#
-#---------------------------------------------------------------#
-#																#
-#	thegate.admin.abydoscartouche								#
-#	thegate.admin.dialgate										#
-#	thegate.admin.creategate									#
-#	thegate.admin.editgate										#
-#	thegate.admin.repairgate									#
-#	thegate.admin.removegate									#
-#	thegate.admin.editallgates									#
-#	thegate.admin.reloadconfig									#
-#	thegate.admin.lockgate										#
-#	thegate.admin.setprivate									#
-#	thegate.admin.tptogate										#
-#	thegate.admin.editnetwork									#
-#	thegate.admin.editowner										#
-#	thegate.admin.editcoowner									#
-#	thegate.admin.editmaterial									#
-#	thegate.admin.breakdhd										#
-#	thegate.admin.ignoreiris									#
-#	thegate.admin.useiris										#
-#	thegate.admin.editidccode									#
-#	thegate.admin.editirismaterial								#
-#	thegate.admin.syncdatabase									#
-#																#
-#	thegate.owner.editgate										#
-#	thegate.owner.creategate									#
-#	thegate.owner.repairgate									#
-#	thegate.owner.removegate									#
-#	thegate.owner.editnetwork									#
-#	thegate.owner.lockgate										#
-#	thegate.owner.setprivate									#
-#	thegate.owner.tptogate										#
-#	thegate.owner.editmaterial									#
-#	thegate.owner.editirismaterial								#
-#	thegate.owner.editidccode									#
-#	thegate.owner.useiris										#
-#																#
-#	thegate.user.dialgate										#
-#	thegate.user.canceldialing									#
-#	thegate.user.quickdial										#
-#	thegate.user.allowteleport									#
-#	thegate.user.abydoscartouche								#
-#	thegate.user.visiblenetwork.[networkname]					#
-#	thegate.user.gatetools										#
-#	thegate.user.idctransmitter									#
-#	thegate.user.viewgatename									#
-#																#
-#---------------------------------------------------------------#
-#	 Link to Count Docu:										#
-#-   https://github.com/Badading/The_Gate/wiki/Permissions     -#
-#																#
-#---------------------------------------------------------------#
-#################################################################
-
-# this plugin uses bStats
-# we use bStats to see how and where the plguin is used
-# all the inforamtion that is collected can be viewed here:
-# https://bstats.org/plugin/bukkit/The_Gate/7042
-
-# if you want to disable this go to the bStats folder in the Plguins folder and disable it in the config.yml
-# but we hope you leave it on :D
 
 # Note:
 # all units of time are measured in server ticks so 20 ticks = 1 sec by default
@@ -263,4 +198,4 @@ GateSoundSettings:
   Gate-Exit-Sound: AMBIENT_UNDERWATER_EXIT
   Gate-Exit-Volume: 1
   Gate-Exit-Pitch: 1
-´´´
+```
