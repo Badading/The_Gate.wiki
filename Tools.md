@@ -7,6 +7,7 @@
 * **Feather**:    "[GateCreator_Tool](https://github.com/Badading/The_Gate/wiki/GateCreator_Tool)"
 * **Blaze rod**:  "[GateEditor_Tool](https://github.com/Badading/The_Gate/wiki/GateEditor_Tool)"
 * **Book**:       "[Abydos Cartouche](https://github.com/Badading/The_Gate/wiki/Abydos-Cartouche)"
+* **Fire Charge**:       "[Abydos Cartouche](https://github.com/Badading/The_Gate/wiki/Abydos-Cartouche)"
 
 
 ### These items can be _drag dropped_ into your inventory. 
