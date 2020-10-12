@@ -1,7 +1,7 @@
 ```
 #######################################
 #-------------------------------------#
-#-	      The Gate v0.1.10       	 -#
+#-	   The Gate v0.1.10          -#
 #-------------------------------------#
 #######################################
 
@@ -9,66 +9,66 @@
 #---------------------------------------------------------------#
 #-              This Plugin uses some Permissions              -#
 #---------------------------------------------------------------#
-#																#
-#	thegate.admin.abydoscartouche								#
-#	thegate.admin.dialgate										#
-#	thegate.admin.creategate									#
-#	thegate.admin.editgate										#
-#	thegate.admin.repairgate									#
-#	thegate.admin.removegate									#
-#	thegate.admin.editallgates									#
-#	thegate.admin.reloadconfig									#
-#	thegate.admin.lockgate										#
-#	thegate.admin.setprivate									#
-#	thegate.admin.tptogate										#
-#	thegate.admin.editnetwork									#
-#	thegate.admin.editowner										#
-#	thegate.admin.editcoowner									#
-#	thegate.admin.editmaterial									#
-#	thegate.admin.breakdhd										#
-#	thegate.admin.ignoreiris									#
-#	thegate.admin.useiris										#
-#	thegate.admin.editidccode									#
-#	thegate.admin.editirismaterial								#
-#	thegate.admin.syncdatabase									#
-#   thegate.admin.gatedescriptioncommand						#
-#	thegate.admin.gatenamecommand								#
-#	thegate.admin.gatecreatecommand								#
-#	thegate.admin.geterotatecommand								#
-#	thegate.admin.gaterotatenearcommand							#
-#																#
-#	thegate.owner.editgate										#
-#	thegate.owner.creategate									#
-#	thegate.owner.repairgate									#
-#	thegate.owner.removegate									#
-#	thegate.owner.editnetwork									#
-#	thegate.owner.lockgate										#
-#	thegate.owner.setprivate									#
-#	thegate.owner.tptogate										#
-#	thegate.owner.editmaterial									#
-#	thegate.owner.editirismaterial								#
-#	thegate.owner.editidccode									#
-#	thegate.owner.useiris										#
-#   thegate.owner.gatedescriptioncommand						#
-#	thegate.owner.gatenamecommand								#
-#	thegate.owner.gatecreatecommand								#
-#	thegate.owner.geterotatecommand								#
-#	thegate.owner.gaterotatenearcommand							#
-#																#
-#	thegate.user.dialgate										#
-#	thegate.user.canceldialing									#
-#	thegate.user.quickdial										#
-#	thegate.user.allowteleport									#
-#	thegate.user.abydoscartouche								#
-#	thegate.user.visiblenetwork.[networkname]					#
-#	thegate.user.gatetools										#
-#	thegate.user.idctransmitter									#
-#	thegate.user.viewgatename									#
-#																#
+#							        #
+#	thegate.admin.abydoscartouche				#
+#	thegate.admin.dialgate					#
+#	thegate.admin.creategate				#
+#	thegate.admin.editgate					#
+#	thegate.admin.repairgate				#
+#	thegate.admin.removegate				#
+#	thegate.admin.editallgates				#
+#	thegate.admin.reloadconfig				#
+#	thegate.admin.lockgate					#
+#	thegate.admin.setprivate				#
+#	thegate.admin.tptogate					#
+#	thegate.admin.editnetwork				#
+#	thegate.admin.editowner					#
+#	thegate.admin.editcoowner				#
+#	thegate.admin.editmaterial				#
+#	thegate.admin.breakdhd					#
+#	thegate.admin.ignoreiris				#
+#	thegate.admin.useiris					#
+#	thegate.admin.editidccode				#
+#	thegate.admin.editirismaterial				#
+#	thegate.admin.syncdatabase				#
+#       thegate.admin.gatedescriptioncommand			#
+#	thegate.admin.gatenamecommand				#
+#	thegate.admin.gatecreatecommand				#
+#	thegate.admin.geterotatecommand				#
+#	thegate.admin.gaterotatenearcommand			#
+#								#
+#	thegate.owner.editgate					#
+#	thegate.owner.creategate				#
+#	thegate.owner.repairgate				#
+#	thegate.owner.removegate				#
+#	thegate.owner.editnetwork				#
+#	thegate.owner.lockgate					#
+#	thegate.owner.setprivate				#
+#	thegate.owner.tptogate					#
+#	thegate.owner.editmaterial				#
+#	thegate.owner.editirismaterial				#
+#	thegate.owner.editidccode				#
+#	thegate.owner.useiris					#
+#       thegate.owner.gatedescriptioncommand			#
+#	thegate.owner.gatenamecommand				#
+#	thegate.owner.gatecreatecommand				#
+#	thegate.owner.geterotatecommand				#
+#	thegate.owner.gaterotatenearcommand			#
+#								#
+#	thegate.user.dialgate					#
+#	thegate.user.canceldialing				#
+#	thegate.user.quickdial					#
+#	thegate.user.allowteleport				#
+#	thegate.user.abydoscartouche				#
+#	thegate.user.visiblenetwork.[networkname]		#
+#	thegate.user.gatetools					#
+#	thegate.user.idctransmitter				#
+#	thegate.user.viewgatename				#
+#								#
 #---------------------------------------------------------------#
-#	 Link to Count Docu:										#
+#	         Link to Count Docu:				#
 #-   https://github.com/Badading/The_Gate/wiki/Permissions     -#
-#																#
+#								#
 #---------------------------------------------------------------#
 #################################################################
 
