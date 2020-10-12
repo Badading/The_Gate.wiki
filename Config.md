@@ -1,9 +1,84 @@
 ```
 #######################################
 #-------------------------------------#
-#-     The Gate v0.1.9-1mc1.16.2     -#
+#-	      The Gate v0.1.10       	 -#
 #-------------------------------------#
 #######################################
+
+#################################################################
+#---------------------------------------------------------------#
+#-              This Plugin uses some Permissions              -#
+#---------------------------------------------------------------#
+#																#
+#	thegate.admin.abydoscartouche								#
+#	thegate.admin.dialgate										#
+#	thegate.admin.creategate									#
+#	thegate.admin.editgate										#
+#	thegate.admin.repairgate									#
+#	thegate.admin.removegate									#
+#	thegate.admin.editallgates									#
+#	thegate.admin.reloadconfig									#
+#	thegate.admin.lockgate										#
+#	thegate.admin.setprivate									#
+#	thegate.admin.tptogate										#
+#	thegate.admin.editnetwork									#
+#	thegate.admin.editowner										#
+#	thegate.admin.editcoowner									#
+#	thegate.admin.editmaterial									#
+#	thegate.admin.breakdhd										#
+#	thegate.admin.ignoreiris									#
+#	thegate.admin.useiris										#
+#	thegate.admin.editidccode									#
+#	thegate.admin.editirismaterial								#
+#	thegate.admin.syncdatabase									#
+#   thegate.admin.gatedescriptioncommand						#
+#	thegate.admin.gatenamecommand								#
+#	thegate.admin.gatecreatecommand								#
+#	thegate.admin.geterotatecommand								#
+#	thegate.admin.gaterotatenearcommand							#
+#																#
+#	thegate.owner.editgate										#
+#	thegate.owner.creategate									#
+#	thegate.owner.repairgate									#
+#	thegate.owner.removegate									#
+#	thegate.owner.editnetwork									#
+#	thegate.owner.lockgate										#
+#	thegate.owner.setprivate									#
+#	thegate.owner.tptogate										#
+#	thegate.owner.editmaterial									#
+#	thegate.owner.editirismaterial								#
+#	thegate.owner.editidccode									#
+#	thegate.owner.useiris										#
+#   thegate.owner.gatedescriptioncommand						#
+#	thegate.owner.gatenamecommand								#
+#	thegate.owner.gatecreatecommand								#
+#	thegate.owner.geterotatecommand								#
+#	thegate.owner.gaterotatenearcommand							#
+#																#
+#	thegate.user.dialgate										#
+#	thegate.user.canceldialing									#
+#	thegate.user.quickdial										#
+#	thegate.user.allowteleport									#
+#	thegate.user.abydoscartouche								#
+#	thegate.user.visiblenetwork.[networkname]					#
+#	thegate.user.gatetools										#
+#	thegate.user.idctransmitter									#
+#	thegate.user.viewgatename									#
+#																#
+#---------------------------------------------------------------#
+#	 Link to Count Docu:										#
+#-   https://github.com/Badading/The_Gate/wiki/Permissions     -#
+#																#
+#---------------------------------------------------------------#
+#################################################################
+
+# this plugin uses bStats
+# we use bStats to see how and where the plguin is used
+# all the inforamtion that is collected can be viewed here:
+# https://bstats.org/plugin/bukkit/The_Gate/7042
+
+# if you want to disable this go to the bStats folder in the Plguins folder and disable it in the config.yml
+# but we hope you leave it on :D
 
 # Note:
 # all units of time are measured in server ticks so 20 ticks = 1 sec by default
@@ -41,7 +116,8 @@ BungeeSettings:
   UseBungee: FALSE
   #The name assigned to this server in the Bungee network
   ServerName: test
-  
+  #Using Proxy plugin on BungeeCord server
+  UseProxy: FALSE
 
 GateMaterial:
   # change the materials every NEW gate is created with
@@ -52,7 +128,7 @@ GateMaterial:
   Default-Chevron-Light-Material-Off: ORANGE_CONCRETE
   Default-Chevron-Light-Material-On: YELLOW_CONCRETE
   Default-Horizon-Material: BLUE_STAINED_GLASS_PANE
-  Default-Iris-Material: GRAY_STAINED_GLASS_PANE
+  Default-Iris-Material: GRAY_CARPET
   
   GateSymbolMaterial: 
     - BAT_SPAWN_EGG
@@ -96,9 +172,6 @@ GateSettings:
   #Radius in witch Gates become visible for Players
   GateVisibilityRadius: 50
 
-  # how long should the gate stay open after dialing
-  ActiveTime: 300
-  
   # Places Barrier Blocks arround the gate so that it has a collider
   PlaceBarrier: FALSE
   
@@ -151,10 +224,6 @@ GateSettings:
   #SPLIT = Numberpad on the left of the dialing button and letters on the right
   DHD-GUI: CLASSIC
 
-  #Sets the speed the gate is dialing at (speeds larger than 6 might brake the plugin but you can try :D)
-  #You can use decimal numbers for better adjustment
-  DialingSpeed: 2.0
- 
   #You can rename the Networks here or add more if you like
   #Note: The network 'Global' will always be in the list of networks as the first network
   Networks:
@@ -166,9 +235,49 @@ GateSettings:
   #World names will be used as networks
   #<custom-world-name>:<world-name>:<default-net-in-that-world (true/false)>
   WorldsAsNetworks:
-    - Overworld:world:true
+    - Overworld:world:false
     - Underworld:world_nether:false
     - End:world_the_end:false
+    
+  #Allowes you to set a dummy owner for the gate
+  UseDummyOwner: FALSE
+  
+  #The displayed name of the dummy owner
+  DummyOwnerName: World
+  
+  AnimationSettings:
+    
+    #Sets if the gate will show a dialing animation (Symbols spinning around the gate)
+    DoDialing: TRUE
+    
+    #Sets if the gate will show the vortex animation before activation (Horizon extending out of the gate)
+    DoVortex: TRUE
+    
+    #Sets if the gate will show the horizon effect(Wobble effect of the horizon)
+    #Deactivate if player experience rubber banding
+    DoHorizonEffect: TRUE
+    
+    #Sets if the gate will show the iris closing and opening animation
+    DoIrisAnimation: TRUE
+    
+    #Sets the tick interval for the animation update
+    DialingAnimationTicks: 1
+    
+    #Sets the tick interval for the animation update
+    IrisAnimaitonTicks: 1
+    
+    #Sets the opening and closing speed of the iris
+    IrisSpeed: 1.0
+    
+    #Sets the speed of the vortex animation
+    VortexSpeed: 5.0
+  
+    #Sets the speed the gate is dialing at (speeds larger than 6 might brake the plugin but you can try :D)
+    #You can use decimal numbers for better adjustment
+    DialingSpeed: 2.0
+    
+    # how long should the gate stay open after dialing
+    ActiveTime: 600
   
 GateSoundSettings:
   Gate-Activate-Sound: ENTITY_EVOKER_CAST_SPELL
@@ -198,4 +307,8 @@ GateSoundSettings:
   Gate-Exit-Sound: AMBIENT_UNDERWATER_EXIT
   Gate-Exit-Volume: 1
   Gate-Exit-Pitch: 1
+  
+#<---DO NOT EDIT--->
+ConfigVersion: 0.0.3
+#<----------------->
 ```
