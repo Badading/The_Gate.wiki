@@ -89,6 +89,26 @@
     <td>thegate.admin.syncdatabase </td>
     <td>allowes to manually sync with the database </td>
   </tr>
+  <tr>
+    <td>thegate.admin.gatedescriptioncommand </td>
+    <td>allowes usage of '/thegate gatedescription' on any gate</td>
+  </tr>
+  <tr>
+    <td>thegate.admin.gatenamecommand </td>
+    <td>allowes usage of '/thegate gatename' on any gate</td>
+  </tr>
+  <tr>
+    <td>thegate.admin.gatecreatecommand </td>
+    <td>allowes usage of '/thegate gatecreate' (ignores config limit)</td>
+  </tr>
+  <tr>
+    <td>thegate.admin.geterotatecommand </td>
+    <td>allowes usage of '/thegate geterotate' on any gate</td>
+  </tr>
+  <tr>
+    <td>thegate.admin.gaterotatenearcommand </td>
+    <td>allowes usage of '/thegate gaterotatenear' on any gate</td>
+  </tr>
 
 
   <tr>
@@ -141,6 +161,26 @@
   <tr>
     <td>thegate.owner.editirismaterial </td>
     <td>allowes to edit the material of the iris of owned gates </td>
+  </tr>
+    <tr>
+    <td>thegate.owner.gatedescriptioncommand </td>
+    <td>allowes usage of '/thegate gatedescription' on owned gate</td>
+  </tr>
+  <tr>
+    <td>thegate.owner.gatenamecommand </td>
+    <td>allowes usage of '/thegate gatename' on owned gate</td>
+  </tr>
+  <tr>
+    <td>thegate.owner.gatecreatecommand </td>
+    <td>allowes usage of '/thegate gatecreate'</td>
+  </tr>
+  <tr>
+    <td>thegate.owner.geterotatecommand </td>
+    <td>allowes usage of '/thegate geterotate' on owned gate</td>
+  </tr>
+  <tr>
+    <td>thegate.owner.gaterotatenearcommand </td>
+    <td>allowes usage of '/thegate gaterotatenear' on owned gate</td>
   </tr>
   
   
