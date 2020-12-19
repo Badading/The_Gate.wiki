@@ -1,6 +1,7 @@
 * [Home](https://github.com/Badading/The_Gate/wiki)
 * [Quickstart](https://github.com/Badading/The_Gate/wiki/QuickStart)
 * [Permission](https://github.com/Badading/The_Gate/wiki/Permissions)
+* [Commands](https://github.com/Badading/The_Gate/wiki/Commands)
 * [Tools](https://github.com/Badading/The_Gate/wiki/Tools)
   * [Gate Create Tool](https://github.com/Badading/The_Gate/wiki/Gate-Create-Tool)
   * [Gate Edit Tool](https://github.com/Badading/The_Gate/wiki/GateEditor_Tool)
