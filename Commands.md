@@ -51,9 +51,9 @@ Will rotate the gate closest to the players location.
 
 **`/thegate commands list <address>`**
 
-Will show a list of all the commands that are registerd on a gate with the given address.
-All the commands are clickable and will be executed by the player when clicked.
-Using the `[X]` at the end of the command will remove it form the gate.
+Will show a list of all the commands that are registerd on a gate with the given address.<br>
+All the commands are clickable and will be executed by the player when clicked.<br>
+Using the `[X]` at the end of the command will remove it form the gate.<br>
 
 **`/thegate commands add <address> <player|console> <OnEnter|OnExit|OnActivate|OnDeactivate> <command>`**
 
