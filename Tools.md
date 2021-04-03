@@ -1,5 +1,5 @@
 There are currently four different tools that you can use to create and edit the gates. All the tools can be aquired from the `GateToolsGUI` via the commads `/gatetools` or `/gt`. These tools are the primary way to create and edit all the gates you create.<br>
-On the next pages you can find more detailed descriptions for the individual items and there functions. 
+On the next pages, listed below, you can find more detailed descriptions for the individual items and there functions. 
 
 * **Feather**:    "[GateCreator_Tool](https://github.com/Badading/The_Gate/wiki/GateCreator_Tool)"
 * **Blaze rod**:  "[GateEditor_Tool](https://github.com/Badading/The_Gate/wiki/GateEditor_Tool)"
