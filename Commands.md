@@ -65,4 +65,4 @@ Possible place holders:<br>
 
 **`/thegate commands remove <address> <OnEnter|OnExit|OnActivate|OnDeactivate> <index>`**
 
-It is adviced to use the /thegate commands list <address> command to remove commands form a gate
+It is adviced to use the `/thegate commands list <address>` command to remove commands form a gate
