@@ -60,4 +60,4 @@ Using the `[X]` at the end of the command will remove it form the gate.
 Will add a given command to the gate.
 The command is treggered by the gate for the given event.
 Possible place holders
-\t`{PLAYER}`\t gets the name of the player who triggered the event
+<\t>`{PLAYER}`<\t> gets the name of the player who triggered the event
