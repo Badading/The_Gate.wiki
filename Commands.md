@@ -7,44 +7,57 @@ Commands:
 
 **`/gatetools`**
 
-Will open the gate tools UI
+Will open the gate tools UI.
 
-All other commands are available under the root command /thegate
+All other commands are available under the root command /thegate.
 
 **`/thegate help`**
 
-Will show a list of commands available to you
+Will show a list of commands available to you.
 
 **`/thegate reload`**
 
-Will reload the config of the plugin
+Will reload the config of the plugin.
 
-**`/thegate permission info <admin|owner|user>`**
+**`/thegate permission info [admin|owner|user]`**
 
-Will show you the list of permissions in that group
+Will show you the list of permissions in that group.
 
 **`/thegate syncdb`**
 
-Will synchronize the plugin with the database
+Will synchronize the plugin with the database.
 
 **`/thegate gatedescription <address> <description>`**
 
-Will set the description for a gate with the given address
+Will set the description for a gate with the given address.
 (the description can be seen above the gate in the hologram or in the item description in the quick dial UI or the Abydos Cartouch)
 
 **`/thegate gatename <address> <name>`**
 
-Will set the name for a gate with the given address
+Will set the name for a gate with the given address.
 (the name can be seen above the gate in the hologram or in the item description in the quick dial UI or the Abydos Cartouch)
 
 **`/thegate create <address> [angle] or in the console /thegate create <address> <worldname> <x> <y> <z> <angle>`**
 
-Will create a gate where the player is standing or from the console at the given loation
+Will create a gate where the player is standing or from the console at the given loation.
 
 **`/thegate rotate <address> <angle>`**
 
-Will set the rotation of the gate with the given address
+Will set the rotation of the gate with the given address.
 
 **`/thegate rotatenear <angle>`**
 
-Will rotate the gate closest to the players location
+Will rotate the gate closest to the players location.
+
+**`/thegate commands list <address>`**
+
+Will show a list of all the commands that are registerd on a gate with the given address.
+All the commands are clickable and will be executed by the player when clicked.
+Using the `[X]` at the end of the command will remove it form the gate.
+
+**`/thegate commands add <address> <event> <command>`**
+
+Will add a given command to the gate.
+The command is treggered by the gate for the given event.
+Possible place holders
+\t`{PLAYER}`\t gets the name of the player who triggered the event
