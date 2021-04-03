@@ -201,11 +201,11 @@
     <td>allowes access to quick dial GUI in DHD </td>
   </tr>
   <tr>
-    <td>thegate.user.dial.<address> </td>
+    <td>thegate.user.dial.[address] </td>
     <td>allowes to dial in and out of gate with <address> if UseGatePerms is set to true in GateEdit GUI </td>
   </tr>
   <tr>
-    <td>thegate.user.teleport.<address> </td>
+    <td>thegate.user.teleport.[address] </td>
     <td>allowes to teleport in and out of gate with <address> if UseGatePerms is set to true in GateEdit GUI </td>
   </tr>
   <tr>
