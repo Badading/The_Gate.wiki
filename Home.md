@@ -1,1 +1,2 @@
 ### The Gate is a plugin where you can create, edit and use your own network of Stargates.
+![](https://github.com/Badading/The_Gate/raw/master/wiki/img/Logo.png)
