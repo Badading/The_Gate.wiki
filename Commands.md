@@ -58,8 +58,8 @@ Using the `[X]` at the end of the command will remove it form the gate.
 **`/thegate commands add <address> <player|console> <OnEnter|OnExit|OnActivate|OnDeactivate> <command>`**
 
 Will add a given command to the gate.
-The command is treggered by the gate for the given event.
-Possible place holders
+The command is triggered by the gate for the given event.
+Possible place holders:
 -`{PLAYER}` gets the name of the player who triggered the event
 -`~ or ~ ~ or ~ ~ ~` for relative position to the player, can be used with coordinates(~ ~10 ~)
 
