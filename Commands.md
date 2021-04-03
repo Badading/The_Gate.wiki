@@ -55,9 +55,14 @@ Will show a list of all the commands that are registerd on a gate with the given
 All the commands are clickable and will be executed by the player when clicked.
 Using the `[X]` at the end of the command will remove it form the gate.
 
-**`/thegate commands add <address> <event> <command>`**
+**`/thegate commands add <address> <player|console> <OnEnter|OnExit|OnActivate|OnDeactivate> <command>`**
 
 Will add a given command to the gate.
 The command is treggered by the gate for the given event.
 Possible place holders
-<pre>`{PLAYER}`<pre> gets the name of the player who triggered the event
+-`{PLAYER}` gets the name of the player who triggered the event
+-`~ or ~ ~ or ~ ~ ~` for relative position to the player, can be used with coordinates(~ ~10 ~)
+
+**`/thegate commands remove <address> <OnEnter|OnExit|OnActivate|OnDeactivate> <index>`**
+
+It is adviced to use the /thegate commands list <address> command to remove commands form a gate
