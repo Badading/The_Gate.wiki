@@ -1,7 +1,7 @@
-## The first GUI you want to open is the GateToolsGUI `/gatetools` or `/gt` , where you can get your items to create, edit and remove the gates.
-
+## Title TBD
 ***
-![](https://github.com/Badading/The_Gate/raw/master/wiki/img/GateToolsUI.png)
+There are currently four different tools that you can use to create and edit the gates. All the tools can be aquired from that `GateToolsGUI` via the commad `/gatetools` or `/gt`. These tools are the primary way to create and edit all the gates you create.<br>
+On the next pages you can find more detaild descriptions to the individual items and there functions. 
 
 ### You will find 4 items in this GUI
 * **Feather**:    "[GateCreator_Tool](https://github.com/Badading/The_Gate/wiki/GateCreator_Tool)"
@@ -9,7 +9,5 @@
 * **Book**:       "[Abydos Cartouche](https://github.com/Badading/The_Gate/wiki/Abydos-Cartouche)"
 * **Fire charge**:       "[IDC-Transmitter](https://github.com/Badading/The_Gate/wiki/IDC-Transmitter)"
 
-
-### These items can be _drag dropped_ into your inventory. 
 
 
